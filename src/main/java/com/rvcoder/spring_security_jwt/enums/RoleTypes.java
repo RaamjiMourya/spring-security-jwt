@@ -1,5 +1,8 @@
 package com.rvcoder.spring_security_jwt.enums;
 
+import lombok.Getter;
+
+@Getter
 public enum RoleTypes {
     ADMIN("ADMIN"),
     USER("USER");
