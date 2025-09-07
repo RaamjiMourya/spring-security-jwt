@@ -15,6 +15,7 @@ import java.util.List;
 public class LicenseDetailsController {
 
     private final LicenseDetailsService licenseDetailsService;
+
     @PostMapping( "/addNewLicense")
     public ResponseEntity<LicenseDetailsDTO> addNewLicense(@Valid @RequestBody LicenseDetailsDTO licenseDetailsDTO) {
         return ResponseEntity.ok(licenseDetailsService.addNewLicense(licenseDetailsDTO));
